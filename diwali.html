@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Happy Diwali 🎆</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="fx"></canvas>
+
+  <div class="card" role="main" aria-labelledby="title">
+    <div class="lights" aria-hidden="true">
+      <span class="bulb" style="background: #ffd54a"></span>
+      <span class="bulb" style="background: #ff8a65"></span>
+      <span class="bulb" style="background: #ffb74d"></span>
+      <span class="bulb" style="background: #4fc3f7"></span>
+    </div>
+
+    <header>
+      <div class="logo">
+        <div class="mark">दी</div>
+        <div>
+          <h3 style="margin:0">Diwali Wishes</h3>
+          <div style="font-size:12px;color:rgba(255,255,255,0.6)">Light · Joy · Prosperity</div>
+        </div>
+      </div>
+      <div>
+        <button class="btn" id="shareBtn" title="Share greeting">Share</button>
+        <button class="btn ghost" id="toggleMusic" title="Toggle fireworks sound">🔊</button>
+      </div>
+    </header>
+
+    <div class="main">
+      <div class="left">
+        <div class="greeting" aria-live="polite">
+          <h2 id="title">Happy Diwali ✨</h2>
+          <p class="text">
+            May the festival of lights fill your life with brightness, joy, and prosperity.
+            Wishing you and your family a safe and sparkling Diwali!
+          </p>
+
+          <div class="cta">
+            <button class="btn" id="sparkBtn">Light Fireworks</button>
+            <button class="btn ghost" id="diyaBtn">Light Diya</button>
+          </div>
+
+          <ul style="margin-top:16px;color:rgba(255,255,255,0.78)">
+            <li>Share this page with loved ones</li>
+            <li>Click "Light Fireworks" for a celebration ✨</li>
+            <li>Click "Light Diya" for a warm glow 🪔</li>
+          </ul>
+        </div>
+
+        <div style="margin-top:18px;color:rgba(255,255,255,0.7)">
+          <strong>Pro tip:</strong> Press the Share button to copy a short message to the clipboard.
+        </div>
+      </div>
+
+      <aside class="right" aria-hidden="false">
+        <div class="diya-wrap">
+          <div class="diya" id="diya">
+            <svg width="260" height="260" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diya lamp">
+              <g transform="translate(0,10)">
+                <ellipse cx="100" cy="150" rx="70" ry="14" fill="#2b0600" opacity="0.35" />
+                <path d="M40 130 C60 90 140 90 160 130 L100 170 Z" fill="#6b2c00" />
+                <path d="M66 126 C80 110 120 110 134 126 L100 146 Z" fill="#ffcc80" />
+                <g class="flame" id="flame">
+                  <path d="M100 60 C110 70 116 86 106 104 C100 115 92 112 92 104 C86 88 94 72 100 60 Z" fill="#ff9f1c" opacity="0.98"/>
+                  <path d="M100 70 C104 78 108 90 102 100 C100 104 96 103 96 100 C92 90 96 78 100 70 Z" fill="#ffd54a" opacity="0.98"/>
+                </g>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <div class="signature">
+          <strong>From</strong>
+          <div style="margin-top:8px;color:rgba(255,255,255,0.9)">Sadia Aman</div>
+          <div style="font-size:12px;color:rgba(255,255,255,0.6);margin-top:6px">Share joy, not fireworks (safely!)</div>
+        </div>
+      </aside>
+    </div>
+
+    <footer>Made with ❤️ — Happy Diwali</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
